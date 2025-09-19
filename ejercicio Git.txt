@@ -1,0 +1,13 @@
+ejercicio con Git y Github
+
+primeros comandos
+
+git config --global user.name "hsromerose46-ux"
+git config --global user.email hsromerose46@inemkennedy.edu.co
+
+git config --list
+clear
+
+git status
+git add  .
+git commit -m "este es mi primera version del archico"
